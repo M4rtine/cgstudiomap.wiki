@@ -15,4 +15,5 @@
     ./bin/start_odoo.sh -d {database_name}
 
 * and connect to your local instance at:
+
     http://localhost:8069
