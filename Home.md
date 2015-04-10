@@ -1,4 +1,4 @@
 Welcome to the cgstudiomap wiki!
 
-Requirements
+[[Requirements|requirements]]
 Installation
