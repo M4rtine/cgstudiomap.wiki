@@ -4,7 +4,7 @@ Welcome to the cgstudiomap wiki!
 * [[Installation|installation]]
 
 Versions:
-* [[0.1: Alpha|0.1:Alpha]]
+* [0.1: Alpha](https://github.com/foutoucour/cgstudiomap/milestones/0.1)
 
 Ressources:
 * code quality: <https://codeclimate.com/github/foutoucour/cgstudiomap>
