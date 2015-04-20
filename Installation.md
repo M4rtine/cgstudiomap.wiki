@@ -1,3 +1,11 @@
+* clone cgstudiomap repository
+
+  git clone https://github.com/foutoucour/cgstudiomap
+
+* go to main directory of the project
+
+  cd cgstudiomap/main
+
 * build of the environment
 
     ./install.sh
