@@ -1,6 +1,6 @@
 1. Dependencies 
 
-  sudo apt-get install git python-pip postgresql python-dev postgresql-server-dev-9.3 libldap2-dev \
+  sudo apt-get install git python-pip postgresql python-dev postgresql-server-dev-9.3 libldap2-dev
     libsasl2-dev libjpeg-dev libxml2-dev libxslt1-dev zlib1g-dev postfix libgeoip-dev
 
   Shapely and geojson are required by geoengine: 
