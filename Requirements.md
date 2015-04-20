@@ -9,11 +9,16 @@
 1. PostgreSQL 
 
 * add a new user
+  
   sudo -s
+  
   su - postgres -c "createuser --superuser --createdb --username postgres --no-createrole -w odoo8dev"
 * and change its password 
+  
   su - postgres -c "psql -c \"ALTER USER odoo8dev WITH PASSWORD 'odoo'\""
+  
   exit
+  
   _this guide might help you to understand better the configuration of your server: http://www.theopensourcerer.com/2014/09/how-to-install-openerp-odoo-8-on-ubuntu-server-14-04-lts/_
 
 * In order to user geolocation with postgres, postgis is required
