@@ -20,9 +20,9 @@ to run an update on the server, please follow the next steps:
 5. restart the service: `service odoo start`
 
 ### Settings
-#### Proxyserver settings:
+#### Proxyserver settings
 Settings of the apache proxyserver as by default gevent_odoo send signals to port 8072.
-```
+``` sh
 file: /etc/apache2/sites-available/000-default.conf
 <VirtualHost *:*>
 	ProxyRequests 		Off
@@ -31,4 +31,14 @@ file: /etc/apache2/sites-available/000-default.conf
 	ProxyPass		/ http://127.0.1.1:8072/
 	ProxyPassReverse	/ http://127.0.1.1:8072/
 </VirtualHost>
+```
+
+#### Database dump
+A dump is performed everyday under the user postgres.
+``` sh
+# Daily dump of the database:
+# the dump of the main database (cgstudiomap) is saved into
+# the folder ~/backups of the user postgres
+# into the file cgstudiomap.YYYY-MM-DD.dump
+0 0 * * * pg_dump cgstudiomap > ~/backups/cgstudiomap.`date +%F`.dump
 ```
