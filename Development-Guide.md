@@ -1,4 +1,4 @@
-This page describe the way, once the server is [[installed|installation]], what are tools to develop.
+This page describe the way, once the server is [[installed|installation]], how to develop for cgstudiomap.
 
 ### Git
 
