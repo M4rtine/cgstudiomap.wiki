@@ -1,1 +1,5 @@
-cg Studio Map, where cg is. The wikipedia of the industry of computer graphics images!
+cg Studio Map, where cg is.
+
+“Never doubt that a small group of thoughtful, committed, citizens can change the world. Indeed, it is the only thing that ever has.”
+
+― Margaret Mead
