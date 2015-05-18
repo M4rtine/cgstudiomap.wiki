@@ -10,9 +10,14 @@ Aim:
 * [x] Add some companies
 * [ ] Set up validations of data
 * [ ] Set up Logo and colors
+* [ ] Set up communication channels (social networks, blog, etc.) (see https://github.com/cgstudiomap/cgstudiomap/wiki/launching-a-website)
 
 ### Beta
 1 August 2015 
+
+Open the project to sign up.
+The beta will allow us to make pivot point (aka drastic changes) if needed. 
+The api should be set during the beta. While the api is built, it is necessary to create relations with other major actors/platform of the industry
 
 ## Milestones:
 * [0.1: Minimal value](https://github.com/cgstudiomap/cgstudiomap/issues?q=milestone%3A%220.1%3A+Minimal+value%22) (deadline: 6 May 2015)
