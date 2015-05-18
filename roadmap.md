@@ -1,7 +1,9 @@
 ## Agenda
 ### Alpha
 6 May 2015 to 1 August 2015
-Private version on invitations only
+
+Private version on invitations only.
+
 Aim:
 * [ ] Test for new concept
 * [ ] Setup the minimal value
