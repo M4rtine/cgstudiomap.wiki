@@ -9,7 +9,7 @@ Goals:
 * [ ] Setup the minimal value
 * [x] Add some companies
 * [ ] Set up validations of data
-* [ ] Set up Logo and colors
+* [ ] Set up Logo and colors of the project
 * [ ] Set up communication channels (social networks, blog, etc.) (see https://github.com/cgstudiomap/cgstudiomap/wiki/launching-a-website) and first connections
 * [ ] Set up the first shot of a FAQ
 
@@ -27,6 +27,9 @@ Goals:
 * Visitor wants to engage
 * Visitor has a visibility of our future moves (api, job hunting assistant, reports, etc.)
 
+To do
+* [ ] Check papers to create the organization
+* [ ] more content (companies, blog post, tweets)
 
 ## Milestones:
 * [0.1: Minimal value](https://github.com/cgstudiomap/cgstudiomap/issues?q=milestone%3A%220.1%3A+Minimal+value%22) (deadline: 6 May 2015)
