@@ -4,20 +4,29 @@
 
 Private version on invitations only.
 
-Aim:
+Goals:
 * [ ] Test for new concept
 * [ ] Setup the minimal value
 * [x] Add some companies
 * [ ] Set up validations of data
 * [ ] Set up Logo and colors
-* [ ] Set up communication channels (social networks, blog, etc.) (see https://github.com/cgstudiomap/cgstudiomap/wiki/launching-a-website)
+* [ ] Set up communication channels (social networks, blog, etc.) (see https://github.com/cgstudiomap/cgstudiomap/wiki/launching-a-website) and first connections
+* [ ] Set up the first shot of a FAQ
 
 ### Beta
 1 August 2015 
 
 Open the project to sign up.
 The beta will allow us to make pivot point (aka drastic changes) if needed. 
-The api should be set during the beta. While the api is built, it is necessary to create relations with other major actors/platform of the industry
+The api should be set during the beta, so the real launch is about the real potential of the website: Data center of the industry. While the api is built, it is necessary to create relations with other major actors/platform of the industry.
+
+Goals:
+* Website to be visited
+* Visitor should sign in
+* Visitor wants to share our content
+* Visitor wants to engage
+* Visitor has a visibility of our future moves (api, job hunting assistant, reports, etc.)
+
 
 ## Milestones:
 * [0.1: Minimal value](https://github.com/cgstudiomap/cgstudiomap/issues?q=milestone%3A%220.1%3A+Minimal+value%22) (deadline: 6 May 2015)
