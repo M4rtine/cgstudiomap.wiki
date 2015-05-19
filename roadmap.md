@@ -1,5 +1,5 @@
 ## Agenda
-### Alpha
+### Alpha: 0.x
 6 May 2015 to 1 August 2015
 
 Private version on invitations only.
@@ -13,7 +13,12 @@ Goals:
 * [ ] Set up communication channels (social networks, blog, etc.) (see https://github.com/cgstudiomap/cgstudiomap/wiki/launching-a-website) and first connections
 * [ ] Set up the first shot of a FAQ
 
-### Beta
+#### Milestones:
+* [0.1: Minimal value](https://github.com/cgstudiomap/cgstudiomap/issues?q=milestone%3A%220.1%3A+Minimal+value%22) (deadline: 6 May 2015)
+* [0.2: Reinforcement of 0.1](https://github.com/cgstudiomap/cgstudiomap/milestones/0.2:%20Reinforcements%20of%200.1) (deadline: 31 May 2015)
+* [0.3: New Design](https://github.com/cgstudiomap/cgstudiomap/milestones/0.3:%20New%20design) (deadline: 30 June 2015)
+
+### Beta: 1.x
 1 August 2015 
 
 Open the project to sign up.
@@ -31,8 +36,11 @@ To do
 * [ ] Check papers to create the organization
 * [ ] more content (companies, blog post, tweets)
 
-## Milestones:
-* [0.1: Minimal value](https://github.com/cgstudiomap/cgstudiomap/issues?q=milestone%3A%220.1%3A+Minimal+value%22) (deadline: 6 May 2015)
-* [0.2: Reinforcement of 0.1](https://github.com/cgstudiomap/cgstudiomap/milestones/0.2:%20Reinforcements%20of%200.1) (deadline: 31 May 2015)
-* [0.3: New Design](https://github.com/cgstudiomap/cgstudiomap/milestones/0.3:%20New%20design) (deadline: 30 June 2015)
+### Stable
+
+Release date to be set.
+
+
+
+
 
