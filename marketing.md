@@ -1,4 +1,6 @@
 This page gathers all the marketing initiative or channels used for the project.
+### Communication
+[[First version by numbers|cgstudiomap.com-by-numbers]]
 
 ### Marketing resources
 [[Marketing Resources|Resources#marketing]]
