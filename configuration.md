@@ -42,3 +42,9 @@ A dump is performed everyday under the user postgres.
 # into the file cgstudiomap.YYYY-MM-DD.dump
 0 0 * * * pg_dump cgstudiomap > ~/backups/cgstudiomap.`date +%F`.dump
 ```
+
+#### Server launch server
+Command used to launch the process of the server:
+``` sh
+/home/cgstudiomap/virtualenvs/cgstudiomap/bin/python2 ./bin/gevent_odoo -c etc/odoo.cfg --unaccent --logfile=/home/cgstudiomap/file.20151203.log -d cgstudiomap
+```
