@@ -2,6 +2,7 @@
 2. [[Installation|installation]]
 3. [[Server Configuration|configuration]]
 4. [[Development Guide|development guide]]
+5. [[Template Guide|template guide]]
 5. [[Resources|Resources]]
 6. [[Roadmap|roadmap]]
 7. [[Marketing / Communication|marketing]]
