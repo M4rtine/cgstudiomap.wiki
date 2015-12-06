@@ -17,7 +17,7 @@ Pour créer une template, il suffit de lui donner une id et un nom.
 <template id='ma_template' name='Ma Template'>
 </template>
 ```
-L'id de la template permettra de l'appeler au niveau du controlleur mais aussi pour de l'imbrication ou de l'héritage.
+L'id de la template permettra de l'appeler au niveau du controlleur mais aussi pour de l'[imbrication](https://github.com/cgstudiomap/cgstudiomap/wiki/template-guide#imbrication) ou de l'[héritage](https://github.com/cgstudiomap/cgstudiomap/wiki/template-guide#h%C3%A9ritage).
 Le nom lui sera affiché dans le menu de customisation des templates dans la barre d'edition des templates (visible uniquement pour ceux qui ont les droits.)
 
 ### Structure d'un module frontend
@@ -80,3 +80,4 @@ L'appel de la template `template_fille` donnera:
     <meta charset="utf-8" />
 </head>
 ```
+
