@@ -1,10 +1,24 @@
 Cette page décrit la philosphie des templates utilisées pour construire les pages de frontend de cgstudiomap
 
 ### Présentation
+Le moteur de template utilisé par odoo, le framework de cgstudiomap, est QWeb: https://www.odoo.com/documentation/8.0/reference/qweb.html
+
+Les principaux modules qui utilisent les templates sont les module qui interagissent sur le frontend.
 Les modules travaillant sur le frontend ont comme préfixe frontend.
 frontend_base est le module ayant l'ensenble des templates pouvant servir à plusieurs pages.
 
 Par convention, le nom du module décrit quelle page il construit.
+
+### fonctions de base
+
+#### Création d'une template
+Pour créer une template, il suffit de lui donner une id et un nom.
+```xml
+<template id='ma_template' name='Ma Template'>
+</template>
+```
+L'id de la template permettra de l'appeler au niveau du controlleur mais aussi pour de l'imbrication ou de l'héritage.
+Le nom lui sera affiché dans le menu de customisation des templates dans la barre d'edition des templates (visible uniquement pour ceux qui ont les droits.)
 
 ### Structure d'un module frontend
 
@@ -18,7 +32,7 @@ Par convention, le nom du module décrit quelle page il construit.
 Les fichiers `__init__.py` de `controllor` et `models` sont importés dans le `__init__.py` du module.
 
 ### Utilisation des templates imbriquées
-La structure des templates incite à utiliser le modèle par imbrication et par héritage.
+La structure des templates incite à utiliser l'imbrication et l'héritage.
 * Imbrication veut dire qu'une template peut contenir d'autres templates et qu'une template peut être incluse dans une autre template.
 * Héritage veut dire qu'une template peut prendre les propriétés d'une autre template pour ce les approprier et voir les modifier. Les modifications ne se faisant que dans la template héritante, pas dans la template mère.
 
@@ -38,3 +52,31 @@ La ligne `<t t-raw="0"/>` est changé en par les lignes présente entre les deux
 Les lignes ajouter ne sont présente que pour cette appel, et ne sont pas distrubuées dans les autres appels de la template qui subit l'ajout.
 
 Pour un exemple live, voir [frontend_homapage.template_body](https://github.com/cgstudiomap/cgstudiomap/blob/develop/main/local_modules/frontend_homepage/templates/template_body.xml) qui est la template principale de la page d'accueil.
+
+#### Héritage
+Grâce au moteur QWeb, il est possible de faire hériter une template d'une autre.
+Cela voudra dire que la template héritant aura tout le code de la template mère. Les code de la template héritante sera éxecuté après que le code de la template parente soit importé.
+Example:
+```xml
+<template id='template_mere' name='Template Mere'>
+    <head>
+        <title>cg Studio Map</title>
+        <meta charset="utf-8" />
+    </head>
+</template>
+
+
+<template id='template_fille' name='Template Fille' inherit_id='template_mere>
+    <xpath expr='//title' position='after'>
+        <link rel="stylesheet" href="/shared_web_theme/static/src/css/base.css" type="text/css"/>
+    </xpath>
+</template>
+```
+L'appel de la template `template_fille` donnera:
+```html
+<head>
+    <title>cg Studio Map</title>
+    <link rel="stylesheet" href="/shared_web_theme/static/src/css/base.css" type="text/css"/>
+    <meta charset="utf-8" />
+</head>
+```
