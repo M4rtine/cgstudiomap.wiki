@@ -46,5 +46,5 @@ A dump is performed everyday under the user postgres.
 #### Server launch server
 Command used to launch the process of the server:
 ``` sh
-/home/cgstudiomap/virtualenvs/cgstudiomap/bin/python2 ./bin/gevent_odoo -c etc/odoo.cfg --unaccent --logfile=/home/cgstudiomap/file.20151203.log -d cgstudiomap
+/home/cgstudiomap/virtualenvs/cgstudiomap/bin/python2 ./bin/gevent_odoo -c etc/odoo_server.cfg --unaccent --logfile=/home/cgstudiomap/file.20151203.log -d cgstudiomap
 ```
