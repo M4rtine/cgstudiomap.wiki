@@ -36,11 +36,9 @@ file: /etc/apache2/sites-available/000-default.conf
 #### Database dump
 A dump is performed everyday under the user postgres.
 ``` sh
-# Daily dump of the database:
-# the dump of the main database (cgstudiomap) is saved into
-# the folder ~/backups of the user postgres
-# into the file cgstudiomap.YYYY-MM-DD.dump
-0 0 * * * pg_dump cgstudiomap > ~/backups/cgstudiomap.`date +%F`.dump
+postgres@cgstudiomap:~$ crontab -l
+# database dump everyday at 2:30 am
+30 2 * * * pg_dump -F t -b -v -f "/var/backups/cgstudiomap/cgstudiomap.dump" cgstudiomap
 ```
 
 #### Server launch server
