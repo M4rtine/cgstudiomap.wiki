@@ -1,6 +1,6 @@
 * clone cgstudiomap repository
 
-  git clone https://github.com/foutoucour/cgstudiomap
+  git clone https://github.com/cgstudiomap/cgstudiomap
 
 * go to main directory of the project
 
