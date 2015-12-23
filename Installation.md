@@ -14,10 +14,6 @@
 
     createdb {database_name}
 
-* set up the database
-
-    ./upgrade.py -d {database_name}
-
 * Start Odoo
 
     ./bin/start_odoo.sh -d {database_name}
