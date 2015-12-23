@@ -17,7 +17,7 @@ to run an update on the server, please follow the next steps:
 2. refresh the branch: `git pull --prune`
 3. Run the script to pull all the dependencies: `./install.sh`
 4. Run update all to have all the code up-to-date: `./bin/upgrade_odoo --logfile=/home/cgstudiomap/updateall.log -d cgstudiomap`
-5. restart the service: `service odoo start`
+
 
 ### Settings
 #### Proxyserver settings
