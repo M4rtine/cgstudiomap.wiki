@@ -5,7 +5,7 @@ Current hardware configuration can be summarized by
 
 Image | Name | IP Address | Status | Memory | Disk | Region
 ------|------|------------|--------|--------|------|--------
-ubuntu 14.04 x64|cgstudiomap|45.55.146.135|Active|1 GB|30 GB|nyc3
+ubuntu 14.04 x64|cgstudiomap|45.55.146.135|Active|4 GB|60 GB|nyc3
 
 ### How to make an update on the server
 **The server pull code coming from the branch `master`. It should never use any other branch.**
