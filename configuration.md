@@ -12,11 +12,8 @@ ubuntu 14.04 x64|cgstudiomap|45.55.146.135|Active|4 GB|60 GB|nyc3
 
 to run an update on the server, please follow the next steps:
 
-1. stop the service odoo: `service odoo stop`
 1. go to the folder of the project: `cd project/cgstudiomap/main`
 2. refresh the branch: `git pull --prune`
-3. Run the script to pull all the dependencies: `./install.sh`
-4. Run update all to have all the code up-to-date: `./bin/upgrade_odoo --logfile=/home/cgstudiomap/updateall.log -d cgstudiomap`
 
 
 ### Settings
