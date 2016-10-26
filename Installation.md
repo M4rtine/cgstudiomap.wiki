@@ -23,10 +23,6 @@ The following guide assume you are under Ubuntu 14.04
 
   > cd cgstudiomap/main
 
-* build of the environment
-
-  > ./install.sh
-
 * set up the postgresql odoo8dev user 
 
   > createuser --createdb --username postgres --no-createrole --no-superuser --pwprompt odoo8dev
