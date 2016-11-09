@@ -10,10 +10,14 @@ The following guide assume you are under Ubuntu 14.04
 
 * install POSTGIS (for geo data)
 
-  > sudo apt-get install -y postgis postgresql-9.3-postgis-2.1
-  > CREATE EXTENSION postgis;
-  > CREATE EXTENSION postgis_topology;
-  > Sudo service postgresql restart
+  * sudo apt-get install -y postgis postgresql-9.3-postgis-2.1
+  * sudo su - postgres
+  * psql
+  * CREATE EXTENSION postgis;
+  * CREATE EXTENSION postgis_topology;
+  * \q
+  * exit
+  * Sudo service postgresql restart
 
 * clone cgstudiomap repository
 
