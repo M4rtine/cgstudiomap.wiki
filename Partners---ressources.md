@@ -1,3 +1,4 @@
+CALL : 
 
 `<iframe src="http://www.cgstudiomap.org/directory"> </iframe>`
 
@@ -11,5 +12,7 @@ CSS :
     left: 0px;
     width: 100%;
     height: 100%;
+    border-style: none;
 }`
+
 
