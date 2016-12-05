@@ -1,4 +1,4 @@
-cg Studio Map, where cg is.
+CG Studio Map, where cg is.
 
 “Never doubt that a small group of thoughtful, committed, citizens can change the world. Indeed, it is the only thing that ever has.”
 
