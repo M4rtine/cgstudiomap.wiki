@@ -68,6 +68,18 @@ Settings of the apache proxyserver as by default gevent_odoo send signals to por
 # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
 </IfModule>
 ```
+
+``` sh
+sudo crontab -l
+# Renew the SSL certification:
+# https://github.com/cgstudiomap/cgstudiomap/issues/809
+# https://hostpresto.com/community/tutorials/how-to-secure-your-apache-using-certbot-ssl/
+# The above command will run the installer script to renew the certificate at 1 AM,
+# every Monday. If the script finds any certificate which is to be renewed within 30 days,
+# installer will automatically renew them. We have used --quiet argument so that installer 
+# will work in background and will not produce any error or warning.
+* 1 * * 1 /etc/certbot-auto renew --quiet 
+```
 #### Database dump
 A dump is performed everyday under the user postgres.
 ``` sh
