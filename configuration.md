@@ -20,16 +20,54 @@ to run an update on the server, please follow the next steps:
 #### Proxyserver settings
 Settings of the apache proxyserver as by default gevent_odoo send signals to port 8072.
 ``` sh
-file: /etc/apache2/sites-available/000-default.conf
-<VirtualHost *:*>
-	ProxyRequests 		Off
-	ProxyPreserveHost	On
-	ProxyVia		On
-	ProxyPass		/ http://127.0.1.1:8072/
-	ProxyPassReverse	/ http://127.0.1.1:8072/
+/etc/apache2/sites-available/000-default.conf 
+<VirtualHost *:80>
+        ServerAdmin             cgstudiomap@gmail.com
+        ServerName              cgstudiomap.org
+        ServerAlias             www.cgstudiomap.org
+
+        ErrorLog                ${APACHE_LOG_DIR}/error.log
+        CustomLog               ${APACHE_LOG_DIR}/access.log combined
+
+        ProxyRequests           Off
+        ProxyPreserveHost       On
+        ProxyVia                On
+        ProxyPass               / http://127.0.1.1:8072/
+        ProxyPassReverse        / http://127.0.1.1:8072/
+
+        RewriteEngine on
+        RewriteCond %{SERVER_NAME} =cgstudiomap.org [OR]
+        RewriteCond %{SERVER_NAME} =www.cgstudiomap.org
+        RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,QSA,R=permanent]
 </VirtualHost>
 ```
 
+``` sh
+/etc/apache2/sites-available/000-default-le-ssl.conf
+<IfModule mod_ssl.c>
+<VirtualHost *:443>
+        ServerAdmin             cgstudiomap@gmail.com
+        ServerName              cgstudiomap.org
+        ServerAlias             www.cgstudiomap.org
+
+        ErrorLog                ${APACHE_LOG_DIR}/error.log
+        CustomLog               ${APACHE_LOG_DIR}/access.log combined
+
+        ProxyRequests           Off
+        ProxyPreserveHost       On
+        ProxyVia                On
+        ProxyPass               / http://127.0.1.1:8072/
+        ProxyPassReverse        / http://127.0.1.1:8072/
+
+        SSLCertificateFile /etc/letsencrypt/live/www.cgstudiomap.org/cert.pem
+        SSLCertificateKeyFile /etc/letsencrypt/live/www.cgstudiomap.org/privkey.pem
+        Include /etc/letsencrypt/options-ssl-apache.conf
+        SSLCertificateChainFile /etc/letsencrypt/live/www.cgstudiomap.org/chain.pem
+</VirtualHost>
+
+# vim: syntax=apache ts=4 sw=4 sts=4 sr noet
+</IfModule>
+```
 #### Database dump
 A dump is performed everyday under the user postgres.
 ``` sh
