@@ -31,6 +31,12 @@ Sudo service postgresql restart
 
 ```createuser --createdb --username postgres --no-createrole --no-superuser --pwprompt odoo8dev```
 
+> You might face the error message: 
+> ```createuser: could not connect to database postgres: FATAL:  Peer authentication failed for user "postgres"```
+> To solve it, see:
+> * http://stackoverflow.com/questions/18664074/getting-error-peer-authentication-failed-for-user-postgres-when-trying-to-ge
+> * http://askubuntu.com/questions/413585/postgres-password-authentication-fails
+
 _Password has to be odoo for the user_
 
 * odoo8dev needs to be superuser to set up properly the databases for odoo.
