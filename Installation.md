@@ -12,11 +12,6 @@ The following guide assume you are under Ubuntu 14.04
 
 ```
 sudo apt-get install -y postgis postgresql-9.3-postgis-2.1
-sudo su - postgres
-psql
-CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology;
-\q
-exit
 Sudo service postgresql restart
 ```
 * clone cgstudiomap repository
@@ -46,6 +41,16 @@ _Password has to be odoo for the user_
 * set up the database
 
 ```createdb {database_name}```
+
+* Need to set up geolocation extensions:
+
+```
+sudo su - postgres
+psql -d {database_name}
+CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology;
+\q
+exit
+```
 
 * set up a `.openerp_serverrc` file in your `$HOME`
 
