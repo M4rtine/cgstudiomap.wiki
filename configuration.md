@@ -83,9 +83,27 @@ sudo crontab -l
 #### Database dump
 A dump is performed everyday under the user postgres.
 ``` sh
-postgres@cgstudiomap:~$ crontab -l
-# database dump everyday at 2:30 am
-30 2 * * * pg_dump -F t -b -v -f "/var/backups/cgstudiomap/cgstudiomap.dump" cgstudiomap
+postgres@cgstudiomap:~/backups$ crontab -l
+# database dump everyday at 2:30. The back-ups override every week.
+30 2 * * * /bin/bash /var/lib/postgresql/backups/backup_daily.sh
+# database dump every Sunday at 2:00 am
+0 2 * * 7 /bin/bash /var/lib/postgresql/backups/backup_weekly.sh
+```
+with
+``` sh
+postgres@cgstudiomap:~/backups$ more backup_*
+::::::::::::::
+backup_daily.sh
+::::::::::::::
+#!/usr/bin/env bash
+# Daily dump of the database cgstudiomap
+/usr/bin/pg_dump -F t -b -v -f "/var/lib/postgresql/backups/cgstudiomap.$(date +\%u).dump" cgstudiomap > /var/log/cgstudiomap/backups/cgstudiomap.$(date +\%u).log 2> /var/log/cgstudiomap/backups/cgstudiomap.$(date +\%u).errlog
+::::::::::::::
+backup_weekly.sh
+::::::::::::::
+#!/usr/bin/env bash
+# Weekly dump of the database cgstudiomap
+/usr/bin/pg_dump -F t -b -v -f "/var/lib/postgresql/backups/cgstudiomap.$(date +\%Y-\%U).dump" cgstudiomap > /var/log/cgstudiomap/backups/cgstudiomap.$(date +\%Y-\%U).log 2> /var/log/cgstudiomap/backups/cgstudiomap.$(date +\%Y-\%U).errlog
 ```
 
 #### Server launch server
