@@ -107,7 +107,10 @@ backup_weekly.sh
 ```
 
 #### Server launch server
-Command used to launch the process of the server:
+The server is launched in a detached screen session.
 ``` sh
-/home/cgstudiomap/virtualenvs/cgstudiomap/bin/python2 ./bin/gevent_odoo -c etc/odoo_server.cfg --unaccent --logfile=/home/cgstudiomap/file.20151203.log -d cgstudiomap
+screen -R odoo
+cd ~/projects/cgstudiomap/main
+python ./bin/gevent_odoo -c /home/cgstudiomap/odoo_server.cfg --unaccent --logfile="/home/cgstudiomap/file.$(date +%Y%m%d).log" -d cgstudiomap
 ```
+`Ctrl A D` to exit the screen session.
