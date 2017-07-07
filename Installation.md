@@ -24,7 +24,7 @@ Sudo service postgresql restart
 
 * set up the postgresql odoo8dev user 
 
-```createuser --createdb --username postgres --no-createrole --no-superuser --pwprompt odoo8dev```
+```createuser --createdb --username postgres --createrole --superuser --pwprompt odoo8dev```
 
 > You might face the error message: 
 > ```createuser: could not connect to database postgres: FATAL:  Peer authentication failed for user "postgres"```
@@ -36,21 +36,18 @@ _Password has to be odoo for the user_
 
 * odoo8dev needs to be superuser to set up properly the databases for odoo.
 
-```ALTER USER odoo8dev WITH SUPERUSER```
 
-* set up the database
-
-```createdb {database_name}```
 
 * Need to set up geolocation extensions:
 
 ```
 sudo su - postgres
-psql -d {database_name}
-CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology;
-\q
+psql -d template1 -c "CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology; CREATE EXTENSION unaccent;"
 exit
 ```
+* set up the database
+
+```createdb {database_name} ```
 
 * set up a `.openerp_serverrc` file in your `$HOME`
 
