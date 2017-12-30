@@ -105,6 +105,12 @@ backup_weekly.sh
 # Weekly dump of the database cgstudiomap
 /usr/bin/pg_dump -F t -b -v -f "/var/lib/postgresql/backups/cgstudiomap.$(date +\%Y-\%U).dump" cgstudiomap > /var/log/cgstudiomap/backups/cgstudiomap.$(date +\%Y-\%U).log 2> /var/log/cgstudiomap/backups/cgstudiomap.$(date +\%Y-\%U).errlog
 ```
+#### Server config files
+The config files of the server are stored on a google drive:
+* .openerp_serverrc: https://docs.google.com/document/d/1QMGExvxKkndl-F8M0GPHxTxAGzZh8ydsRSRvF5hsPF0
+* odoo_server.cfg: https://docs.google.com/document/d/1u7vFN7hdPPH9vrPLMjOOv8MaT78DFpl9vGLm4Zv7Xzw
+
+PS: send an email to cgstudiomap@gmail.com to have the permission to see the config files.
 
 #### Server launch server
 The server is launched in a detached screen session.
